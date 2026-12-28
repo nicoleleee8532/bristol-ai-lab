@@ -18,4 +18,11 @@ pip install torch numpy matplotlib jupyter
 jupyter notebook
 ```
 
+## Run results
+
+Results from running each lab (printed output, plots and a short write-up):
+
+- Week 5: [`Week_05/Results`](Week_05/Results/README.md)
+- Week 8 (PCA on dialect words, partly run): [`Week_08/Results`](Week_08/Results/README.md)
+
 More weeks will be added as the course goes on.

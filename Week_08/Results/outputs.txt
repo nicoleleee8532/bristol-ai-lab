@@ -1,0 +1,9 @@
+fraction of variance, PC1-PC5 (%): [27.9 15.   6.   5.5  4.8]
+PC1+PC2 together (%): 42.9
+components for 50%: 4  for 80%: 14
+PC1 most negative words: ['28_chav', '38_stream', '25_mate', '21_baby', '35_alley', '23_nanny']
+PC1 most positive words: ['28_ned', '38_burn', '23_granny', '21_wean', '01_roasting', '25_pal']
+PC2 most negative words: ['31_plimsolls', '30_trousers', '35_alley', '08_bunk', '28_chav', '07_play']
+PC2 most positive words: ['31_pumps', '35_ginnel', '20_mardy', '30_pants', '28_scally', '07_lake']
+PC3 most negative words: ['14_cack_handed', '31_trainers', '06_angry', '18_gorgeous', '37_pour', '10_wallop']
+PC3 most positive words: ['31_plimsolls', '14_left', '06_pissed_off', '17_mental', '21_bairn', '16_loaded']

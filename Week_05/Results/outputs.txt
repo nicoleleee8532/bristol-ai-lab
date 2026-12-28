@@ -1,0 +1,86 @@
+Updates   Empirical logistic loss   Mistakes
+      0                 69.314713         50
+      1                 69.313766         36
+     10                 69.310265         39
+    100                 69.308266         47
+  10000                 69.308273         47
+narrow_W1: torch.Size([2, 2]) narrow_b1: torch.Size([2])
+narrow_W2: torch.Size([2, 1]) narrow_b2: torch.Size([1])
+Scalar parameters: 9
+Dataset output shape: torch.Size([100, 1])
+Initial empirical logistic loss: 130.99008178710938
+Initial mistakes: 50
+Mistake-count checks passed.
+u: tensor([ 1., -2.], requires_grad=True)
+Gradient of Q: tensor([ 2., -4.])
+narrow_W1: torch.Size([2, 2]) torch.Size([2, 2])
+narrow_b1: torch.Size([2]) torch.Size([2])
+narrow_W2: torch.Size([2, 1]) torch.Size([2, 1])
+narrow_b2: torch.Size([1]) torch.Size([1])
+After the toy update: tensor([ 0.8000, -1.6000], requires_grad=True)
+Cleared gradient: None
+Updates   Empirical logistic loss   Mistakes
+0 130.99008178710938 50
+1 120.93195343017578 50
+10 83.86607360839844 66
+100 70.54930114746094 58
+10000 69.30827331542969 47
+Mistakes on the four centres: 0
+Mistakes on the noisy observations: 8
+Empirical logistic loss on the noisy observations: 54.07107925415039
+Selected seed: 1
+Final empirical logistic loss: 24.280052185058594
+Mistakes: 12
+Seed   Final empirical logistic loss   Mistakes
+0 52.711830139160156 28
+1 24.280052185058594 12
+2 39.35316467285156 27
+3 24.284128189086914 12
+4 36.11848449707031 25
+Selected seed: 1
+Seed: 0
+wide_W1: torch.Size([2, 100]) wide_b1: torch.Size([100])
+wide_W2: torch.Size([100, 1]) wide_b2: torch.Size([1])
+Scalar parameters: 401
+Seed: 1
+wide_W1: torch.Size([2, 100]) wide_b1: torch.Size([100])
+wide_W2: torch.Size([100, 1]) wide_b2: torch.Size([1])
+Scalar parameters: 401
+Seed: 2
+wide_W1: torch.Size([2, 100]) wide_b1: torch.Size([100])
+wide_W2: torch.Size([100, 1]) wide_b2: torch.Size([1])
+Scalar parameters: 401
+Seed: 3
+wide_W1: torch.Size([2, 100]) wide_b1: torch.Size([100])
+wide_W2: torch.Size([100, 1]) wide_b2: torch.Size([1])
+Scalar parameters: 401
+Seed: 4
+wide_W1: torch.Size([2, 100]) wide_b1: torch.Size([100])
+wide_W2: torch.Size([100, 1]) wide_b2: torch.Size([1])
+Scalar parameters: 401
+Selected seed: 1
+Final empirical logistic loss: 3.932241201400757
+Mistakes: 1
+Seed   Final empirical logistic loss   Mistakes
+0 4.38054895401001 1
+1 3.932241201400757 1
+2 4.3576860427856445 1
+3 4.2630414962768555 1
+4 4.2129058837890625 1
+Selected seed: 1
+W1: torch.Size([2, 5]) b1: torch.Size([5])
+W2: torch.Size([5, 7]) b2: torch.Size([7])
+W3: torch.Size([7, 1]) b3: torch.Size([1])
+Scalar parameters: 65
+W1: torch.Size([2, 5]) torch.Size([2, 5])
+b1: torch.Size([5]) torch.Size([5])
+W2: torch.Size([5, 7]) torch.Size([5, 7])
+b2: torch.Size([7]) torch.Size([7])
+W3: torch.Size([7, 1]) torch.Size([7, 1])
+b3: torch.Size([1]) torch.Size([1])
+Updates   Empirical logistic loss   Mistakes
+0 95.48262023925781 33
+1 86.02975463867188 28
+100 35.82895278930664 10
+10000 2.650494337081909 1
+5-7 network WITHOUT ReLU: loss 69.30827331542969 mistakes 47
